@@ -1,3 +1,5 @@
+> **Archived.** This SoulCalibur VI fork of DXMT is now read-only. Its work continues in the `dxmt/` folder of [foobisdweik/SoulCalibur-VI-DXMT-Patches](https://github.com/foobisdweik/SoulCalibur-VI-DXMT-Patches), with its full history. Its other branches are kept there as `archive/dxmt/*`.
+
 # Mullion
 
 Mullion translates Direct3D 10, 11 and 12 to Metal, so Windows games run on Apple silicon Macs through Wine. It is free
